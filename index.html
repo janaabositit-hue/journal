@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My 2027</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Caveat:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Karla,sans-serif;padding:env(safe-area-inset-top) 0 90px}
+main{max-width:720px;margin:auto;padding:16px}h1,h2{font-family:'Young Serif',serif;font-weight:400;margin:14px 0 8px}h1{font-size:2.4rem;line-height:1.1}
+.hand{font:600 1.5rem Caveat,cursive;color:var(--ac)}
+button,input,select,.btn{font:inherit;min-height:44px;border:1.5px solid var(--ac);border-radius:6px;background:var(--card);color:var(--ink);padding:8px 12px}
+input{width:100%;margin:4px 0}button.on{background:var(--ac);color:var(--card)}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pol{position:relative;display:inline-block;background:#fff;color:#222;padding:10px 10px 6px;box-shadow:2px 6px 16px #0003;transform:rotate(-1.5deg);margin:14px 4px;max-width:100%;text-align:center}
+.pol:before{content:"";position:absolute;top:-10px;left:35%;width:30%;height:22px;background:var(--ac);opacity:.35;transform:rotate(3deg)}
+.pol img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal button{padding:0;aspect-ratio:1;min-height:0;font-size:.85rem;border-width:1px}
+progress{width:100%;accent-color:var(--ac)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1.5px solid var(--ac);padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;text-align:center;padding:10px 0;color:var(--ink);text-decoration:none;font-size:.8rem}
+</style></head><body><main id="app">Opening your journal…</main>
+<nav><a href="#home">🏠<br>Home</a><a href="#cal">🗓️<br>Year</a><a href="#day">✏️<br>Today</a><a href="#photos">📷<br>Photos</a><a href="#set">⚙️<br>Settings</a></nav>
+<script src="app.js"></script><script src="extra.js"></script><script src="final.js"></script></body></html>
